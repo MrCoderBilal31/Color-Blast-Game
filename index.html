@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Blast Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game">
+        <h1>🌈 COLOR BLAST</h1>
+        <p>Find the correct color!</p>
+
+        <div class="stats">
+            <h3>Score: <span id="score">0</span></h3>
+            <h3>Time: <span id="time">30</span></h3>
+        </div>
+
+        <div class="target-box">
+            <h2>Find This Color:</h2>
+            <h2 id="targetName">Ready?</h2>
+            <div id="targetColor"></div>
+        </div>
+
+        <div class="colors" id="colors">
+        </div>
+
+        <button id="startBtn">Start Game</button>
+
+        <h3 id="message">Ready to play?</h3>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
